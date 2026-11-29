@@ -34,9 +34,9 @@
     "DalamudApiLevel": 15,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/TheVanses/Indomitable-DalamudRepo/main/plugins/MerchantDuo/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/TheVanses/Indomitable-DalamudRepo/main/plugins/MerchantDuo/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/TheVanses/Indomitable-DalamudRepo/main/plugins/MerchantDuo/testing-0.1.15.zip",
-    "LastUpdate": 1795976513,
-    "TestingAssemblyVersion": "0.1.15.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/TheVanses/Indomitable-DalamudRepo/main/plugins/MerchantDuo/testing-0.1.19.zip",
+    "LastUpdate": 1795977035,
+    "TestingAssemblyVersion": "0.1.19.0",
     "TestingDalamudApiLevel": 15
   }
 ]
