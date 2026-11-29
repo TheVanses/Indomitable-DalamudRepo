@@ -27,7 +27,7 @@
     "Author": "Local",
     "Name": "商客双人助手",
     "InternalName": "MerchantDuo",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.1.0",
     "Description": "双人联调预览版。支持准备确认、录制路线回放、BossModReborn 联动和通关计数。申请、投点及退本需手动，尚待双端实测。",
     "Punchline": "双人流程计数",
     "ApplicableVersion": "any",
@@ -35,6 +35,6 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/TheVanses/Indomitable-DalamudRepo/main/plugins/MerchantDuo/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/TheVanses/Indomitable-DalamudRepo/main/plugins/MerchantDuo/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/TheVanses/Indomitable-DalamudRepo/main/plugins/MerchantDuo/latest.zip",
-    "LastUpdate": 1795957115
+    "LastUpdate": 1795958869
   }
 ]
